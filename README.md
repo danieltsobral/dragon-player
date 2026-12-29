@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐉 DragonPlayer — Plataforma Full-Stack de Growth, Funil de Conversão, Checkout & Automação Multicanal
+# DragonPlayer — Plataforma Full-Stack de Growth, Funil de Conversão, Checkout & Automação Multicanal
 
 ### Ramificação Estratégica de Aquisição, Captação de Leads, Pagamentos Pix e Disparo em Escala do Ecossistema **Dragon Play**
 
